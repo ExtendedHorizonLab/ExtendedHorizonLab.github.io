@@ -883,3 +883,32 @@ a:hover { text-decoration: underline; }
   .section-title { font-size: 1.7rem; }
   .page-hero h1 { font-size: 2.1rem; }
 }
+
+/* ===== Phone layout fixes ===== */
+@media (max-width: 767px) {
+  /* Header: keep logo + title on one line next to the menu button */
+  .header-inner { padding: 0 16px; gap: 12px; }
+  .site-logo { gap: 8px; min-width: 0; }
+  .site-logo-mark { height: 26px; }
+  .logo-text { font-size: 1rem; white-space: nowrap; }
+
+  /* Justified paragraphs leave large word gaps on narrow screens */
+  [style*="text-align:justify"] { text-align: left !important; }
+
+  /* Organizers page: photo above the bio instead of a narrow side column */
+  .organizer-bio-card { grid-template-columns: 1fr; gap: 14px; }
+  .organizer-bio-email, .organizer-bio-affil, .organizer-bio-desc { overflow-wrap: anywhere; }
+
+  /* Schedule: stack the label above the session text */
+  .schedule-table, .schedule-table tbody, .schedule-table tr, .schedule-table td { display: block; width: 100%; }
+  .schedule-table .time-col, .schedule-table .time-col.wrap { width: auto; white-space: normal; padding-bottom: 0; }
+  .schedule-table td + td { padding-top: 4px; }
+}
+
+@media (max-width: 374px) {
+  .logo-text { font-size: .9rem; }
+}
+
+@media (max-width: 340px) {
+  .site-logo-mark { display: none; }
+}
