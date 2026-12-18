@@ -82,7 +82,12 @@
                   {{ if .Params.thumbnail }}
                   <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}">
                   {{ else if eq .Params.publication_status "To appear" }}
-                  <img class="pub-thumb-placeholder pub-thumb-forthcoming" src="{{ "images/publications/to-appear.png" | relURL }}" alt="" width="448" height="448" loading="lazy">
+                  <div class="pub-forthcoming-art">
+                    <img class="pub-thumb-placeholder pub-thumb-forthcoming" src="{{ "images/publications/to-appear.png" | relURL }}" alt="" width="448" height="448" loading="lazy">
+                    {{ with .Params.conference_logo }}
+                      <img class="pub-conference-logo" src="{{ . | relURL }}" alt="" loading="lazy">
+                    {{ end }}
+                  </div>
                   {{ else }}
                   <img class="pub-thumb-placeholder" src="{{ "images/mascot-laptop-hd.png" | relURL }}" alt="" width="495" height="668" loading="lazy">
                   {{ end }}

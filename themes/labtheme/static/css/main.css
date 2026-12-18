@@ -477,6 +477,31 @@ nav ul li a.active {
   padding: 0.125rem;
 }
 
+.pub-forthcoming-art {
+  background: var(--bg-light);
+  border-radius: 0.5rem;
+}
+
+.pub-forthcoming-art img.pub-thumb-forthcoming,
+.pub-forthcoming-art img.pub-conference-logo {
+  border: 0;
+  box-shadow: none;
+}
+
+.pub-forthcoming-art img.pub-conference-logo {
+  display: block;
+  width: 80%;
+  height: 2.4rem;
+  object-fit: contain;
+  padding: 0.25rem;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.pub-forthcoming-art:has(.pub-conference-logo) {
+  padding-bottom: 0.5rem;
+}
+
 .pub-info {
   flex: 1;
 }
