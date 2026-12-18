@@ -8,5 +8,6 @@ authors: ["Renkai Ma", "Xiaoyi Tian", "Qiao Jin", "Kaiwen Sun", "Bengisu Cagilta
 equal_contributors: ["Renkai Ma", "Xiaoyi Tian", "Qiao Jin"]
 pub_type: "workshop proposal"
 paper_tags: ["ai", "families", "ethics", "conceptual"]
+website: "https://family-ai-chi2027.netlify.app/"
 summary: "Building on earlier family-centered AI and care ecosystem workshops, this workshop explores how AI affects family relationships and caregiving across generations."
 ---
